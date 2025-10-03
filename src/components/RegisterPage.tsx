@@ -157,7 +157,7 @@ const RegisterPage: React.FC<RegisterPageProps> = ({ onNavigate, onLogin }) => {
       {/* Right Side - Welcome Message */}
       <div className="flex-1 bg-gradient-to-br from-emerald-600 to-green-700 flex flex-col justify-center items-start p-12 lg:p-20 text-white">
         <h1 className="text-5xl lg:text-6xl font-bold mb-8 leading-tight">
-          Join Beam AI!
+          Join Neev AI!
         </h1>
         <p className="text-xl opacity-90 leading-relaxed max-w-md">
           Create your account and start revolutionizing your construction takeoff process with AI-powered tools.

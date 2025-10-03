@@ -5,6 +5,12 @@
 /.pnp
 .pnp.js
 
+node_modules
+dist
+.next
+.env
+
+
 # testing
 /coverage
 
